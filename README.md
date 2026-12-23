@@ -1,2 +1,2 @@
 # TENE8
-Web resmi XE8
+us memori in here
